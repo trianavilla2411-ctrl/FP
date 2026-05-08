@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Ciclo suma de cinco"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-30 03:31:50 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTMwOzAzOjIzOjU2IHAuwqBtLjsyNDM4"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTMwOzAzOjMxOjUwIHAuwqBtLjsxOzI1Mzk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <for variable="i" start="1" end="10" direction="inc" step="1">
+                <output expression="5&amp;&quot;+&quot;&amp;i&amp;&quot;=&quot;&amp;i+5" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

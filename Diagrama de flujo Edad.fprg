@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Diagrama de flujo Edad"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-16 09:23:33 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTE2OzA4OjM0OjMwIHAuwqBtLjsyNDQx"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTE2OzA5OjIzOjMzIHAuwqBtLjsxOzI1NTE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="A&#241;oN, A&#241;oA, Edad" type="Integer" array="False" size=""/>
+            <input variable="A&#241;oN"/>
+            <input variable="A&#241;oA"/>
+            <assign variable="Edad" expression="A&#241;oA-A&#241;oN"/>
+            <output expression="Edad" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

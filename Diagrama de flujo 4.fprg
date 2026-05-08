@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Diagrama de flujo 4"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-09 09:31:59 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTA5OzA5OjA0OjIwIHAuwqBtLjsyNDQw"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTA5OzA5OjMxOjU5IHAuwqBtLjsxOzI1NjA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="CT, VB, CD" type="Integer" array="False" size=""/>
+            <input variable="VB"/>
+            <input variable="CT"/>
+            <if expression="CT&gt;CB">
+                <then>
+                    <assign variable="CD" expression="CB-CT"/>
+                    <output expression="CD" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;No alcanza&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

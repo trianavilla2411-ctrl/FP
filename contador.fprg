@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="contador"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-30 06:59:06 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTMwOzA2OjQwOjExIHAuwqBtLjsyNDMx"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTMwOzA2OjU5OjA2IHAuwqBtLjsxOzI1NTM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, j" type="Integer" array="False" size=""/>
+            <assign variable="j" expression="0"/>
+            <for variable="i" start="1" end="20" direction="inc" step="1">
+                <assign variable="j" expression="j+1"/>
+                <output expression="j" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

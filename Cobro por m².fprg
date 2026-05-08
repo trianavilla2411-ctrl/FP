@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Cobro por m&#178;"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-23 05:41:08 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTIzOzA1OjMyOjA4IHAuwqBtLjsyNDM5"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTIzOzA1OjQxOjA4IHAuwqBtLjsxOzI1NDc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Ancho, Largo, Total, &#193;rea, precioporm&#178;" type="Integer" array="False" size=""/>
+            <input variable="Ancho"/>
+            <input variable="Largo"/>
+            <assign variable="&#193;rea" expression="Ancho*Largo"/>
+            <input variable="Precioporm&#178;"/>
+            <assign variable="Total" expression="&#225;rea*precioporm&#178;"/>
+            <output expression="Total" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
