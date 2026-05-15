@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="promedio ciclo mientras"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-05-14 07:40:20 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA1LTE0OzA2OjMzOjQyIHAuwqBtLjsyNDQw"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA1LTE0OzA3OjQwOjIwIHAuwqBtLjsxOzI1NDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, ctd, suma, prm, edad" type="Integer" array="False" size=""/>
+            <input variable="ctd"/>
+            <assign variable="i" expression="1"/>
+            <assign variable="suma" expression="0"/>
+            <while expression="i&lt;=ctd">
+                <input variable="edad"/>
+                <assign variable="suma" expression="suma+edad"/>
+                <assign variable="i" expression="i+1"/>
+            </while>
+            <assign variable="prm" expression="suma/ctd"/>
+            <output expression="prm" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

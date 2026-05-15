@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Diagrama de flujo3"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-09 07:58:54 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTA5OzA3OjA0OjE0IHAuwqBtLjsyNDQx"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTA5OzA3OjU4OjU0IHAuwqBtLjsxOzI1NjI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="TipoH" type="String" array="False" size=""/>
+            <declare name="ValorT, DiasH" type="Integer" array="False" size=""/>
+            <input variable="TipoH"/>
+            <input variable="DiasH"/>
+            <if expression="TipoH=&quot;A&quot;">
+                <then>
+                    <assign variable="ValorT" expression="DiasH*70000"/>
+                </then>
+                <else>
+                    <if expression="TipoH=&quot;V&quot;">
+                        <then>
+                            <assign variable="ValorT" expression="DiasH*60000"/>
+                        </then>
+                        <else>
+                            <assign variable="ValorT" expression="DiasH*100000"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="ValorT" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

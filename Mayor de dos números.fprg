@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Mayor de dos n&#250;meros"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-23 05:55:40 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTIzOzA1OjQ2OjEwIHAuwqBtLjsyNDM3"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTIzOzA1OjU1OjQwIHAuwqBtLjsxOzI1NDg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N1, N2, Total" type="Integer" array="False" size=""/>
+            <input variable="N1"/>
+            <input variable="N2"/>
+            <if expression="N1&gt;N2">
+                <then>
+                    <input variable="N1"/>
+                </then>
+                <else>
+                    <input variable="N2"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

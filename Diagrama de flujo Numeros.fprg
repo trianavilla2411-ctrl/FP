@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Diagrama de flujo Numeros"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-16 08:26:03 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTE2OzA3OjU2OjI5IHAuwqBtLjsyNDUy"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTE2OzA4OjI2OjAzIHAuwqBtLjsxOzI1NTA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N1, N2, N3, Total" type="Integer" array="False" size=""/>
+            <input variable="N1"/>
+            <input variable="N2"/>
+            <input variable="N3"/>
+            <assign variable="Total" expression="N1+N2+N3"/>
+            <output expression="Total" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

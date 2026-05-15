@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="figuras diagrama tortuga"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-30 07:28:47 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTMwOzA3OjE0OjUwIHAuwqBtLjsyNDM2"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTMwOzA3OjI4OjQ3IHAuwqBtLjsxOzI1NTU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, cant, j" type="Integer" array="False" size=""/>
+            <input variable="cant"/>
+            <for variable="j" start="1" end="cant" direction="inc" step="1">
+                <for variable="i" start="1" end="cant" direction="inc" step="1">
+                    <forward expression="100" pen="down"/>
+                    <turn expression="360/cant" rotate="right"/>
+                </for>
+                <turn expression="360/cant" rotate="right"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

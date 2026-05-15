@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="escaleras diagrama tortuga"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-30 07:11:05 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTMwOzA2OjU5OjExIHAuwqBtLjsyNDQx"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTMwOzA3OjExOjA1IHAuwqBtLjsxOzI1NDE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, cant" type="Integer" array="False" size=""/>
+            <input variable="cant"/>
+            <for variable="i" start="1" end="cant" direction="inc" step="1">
+                <forward expression="100" pen="down"/>
+                <turn expression="90" rotate="right"/>
+                <forward expression="100" pen="down"/>
+                <turn expression="90" rotate="left"/>
+            </for>
+            <turn expression="180" rotate="right"/>
+            <forward expression="cant*100" pen="down"/>
+            <turn expression="270" rotate="left"/>
+            <forward expression="cant*100" pen="down"/>
+        </body>
+    </function>
+</flowgorithm>

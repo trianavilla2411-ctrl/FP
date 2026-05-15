@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Mayor de tres N&#250;meros"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-23 06:03:49 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTIzOzA1OjU1OjQ5IHAuwqBtLjsyNDQ5"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTIzOzA2OjAzOjQ5IHAuwqBtLjsxOzI1NTE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Nm1, Nm2, Nm3, menor" type="Integer" array="False" size=""/>
+            <input variable="Nm1"/>
+            <input variable="Nm2"/>
+            <input variable="Nm3"/>
+            <assign variable="Menor" expression="Nm1"/>
+            <if expression="Nm2&lt;menor">
+                <then>
+                    <assign variable="menor" expression="Nm2"/>
+                </then>
+                <else/>
+            </if>
+            <if expression="Nm3&lt;menor">
+                <then>
+                    <assign variable="menor" expression="Nm3"/>
+                </then>
+                <else/>
+            </if>
+            <output expression="Menor" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

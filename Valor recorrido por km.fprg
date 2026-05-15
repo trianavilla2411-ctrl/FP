@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Valor recorrido por km"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-23 05:31:23 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTIzOzA1OjE2OjU3IHAuwqBtLjsyNDQ1"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTIzOzA1OjMxOjIzIHAuwqBtLjsxOzI1NDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Valorkm, km, Total" type="Integer" array="False" size=""/>
+            <input variable="km"/>
+            <input variable="ValorKm"/>
+            <assign variable="Total" expression="valorkm*km"/>
+            <output expression="Total" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

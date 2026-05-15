@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Valor por metro cubico"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-23 05:46:02 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTIzOzA1OjQxOjE4IHAuwqBtLjsyNDQw"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTIzOzA1OjQ2OjAyIHAuwqBtLjsxOzI1NDY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Largo, Ancho, Alto, precioporm&#178;, volumen, Total" type="Integer" array="False" size=""/>
+            <input variable="Largo"/>
+            <input variable="Ancho"/>
+            <input variable="Alto"/>
+            <assign variable="volumen" expression="Largo*Ancho*Alto"/>
+            <input variable="Precioporm&#178;"/>
+            <assign variable="Total" expression="volumen*precioporm&#178;"/>
+            <output expression="Total" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

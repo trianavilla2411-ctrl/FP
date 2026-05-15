@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Diagrama de flujo &#193;rea cono"/>
+        <attribute name="authors" value="diazz"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-16 07:54:44 p.&#160;m."/>
+        <attribute name="created" value="ZGlheno7RElBWjsyMDI2LTA0LTE2OzA2OjE3OjE0IHAuwqBtLjsyNDQy"/>
+        <attribute name="edited" value="ZGlheno7RElBWjsyMDI2LTA0LTE2OzA3OjU0OjQ0IHAuwqBtLjsxOzI1NTU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Total, AT, AC, A, B, C" type="Integer" array="False" size=""/>
+            <input variable="A"/>
+            <input variable="B"/>
+            <input variable="C"/>
+            <assign variable="Total" expression="((A-C)*B)/2+(C*B)"/>
+            <output expression="Total" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
